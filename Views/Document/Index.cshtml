@@ -1,0 +1,17 @@
+﻿@* @model TModel *@
+
+@{
+    ViewBag.Title = "title";
+}
+
+<h2>@ViewBag.Title.</h2>
+@using (Html.BeginForm("Load", "Document", FormMethod.Post, new {enctype = "multipart/form-data"}))
+{
+    <input type="file" name="upload"/>
+    <br>
+    <input type="text" name="fileUuid"/>
+    <input type="submit" value="Загрузить"/>
+}
+<div>
+
+</div>
